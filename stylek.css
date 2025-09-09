@@ -1,0 +1,95 @@
+html{
+
+background-color:  #f5fffa;
+
+}
+body{
+		width: 1200px;
+margin: 0 auto;
+
+}
+
+
+
+
+
+#tytul{
+padding: 10px;
+background-color: orange;
+
+	
+}
+#lewa{
+background-color: grey;
+float:left;
+height:500px;
+width:200px;
+padding:5px;
+box-sizing: border-box;
+
+
+
+}
+
+#srodek{
+	background-color: aqua;
+	float:left;
+	height:500px;
+	width:1000px;
+	padding:5px;
+	box-sizing: border-box;
+}
+#menu{
+	padding:10px;
+	clear:both;
+background-color:pink;
+}
+#dol{
+	padding:10px;
+	background-color: orange;
+}
+#dol p{
+		line-height: 1.8;
+		text-indent:50px;
+		
+		
+		}
+	
+a {
+	text-decoration: none;
+	font-weight: 900;
+}
+
+
+a.ods:link{
+	color: green;
+}
+a.ods:active{
+	background-color: orange;
+}
+a.ods:visited{
+	color:fuchsia
+}
+a.ods:hover{
+	color: white;
+}
+/*Pseudoelementy */
+p::first-letter{
+	color:fuchsia;
+	font-size: 32px;
+	font-weight: bold;
+}
+p::first-line{
+	color:blue;
+}
+p::before{
+	content:"To jest akapit.";
+	color: orange;
+
+}
+p::after{
+	content:"Koniec";
+	color:lime;
+}
+
+
